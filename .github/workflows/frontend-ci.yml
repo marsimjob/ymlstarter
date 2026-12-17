@@ -1,6 +1,10 @@
 name: Frontend CI
 
-on: [pull_request]
+on:
+  pull_request:
+    paths:
+      - "frontend/**"
+      - ".github/workflows/frontend-ci.yml"
 
 permissions:
   contents: read
