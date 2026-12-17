@@ -7,7 +7,7 @@ const string FrontendCorsPolicy = "frontend";
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
-builder.Services.AddOpenA  pi();
+builder.Services.AddOpenA pi();
 builder.Services.AddProblemDetails();
 builder.Services.AddSingleton(TimeProvider.System);
 
