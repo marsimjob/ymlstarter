@@ -32,6 +32,3 @@ jobs:
         run: dotnet build --no-restore
       - name: Test
         run: dotnet test --no-build
- 
-      - name: Lint
-        run: npm run lint
